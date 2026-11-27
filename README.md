@@ -39,4 +39,17 @@ lag früher im eigenen Repo `vortrag_wdh`; die alte Adresse
 3. Wo der Vortrag sonst gelistet ist (z. B. `ag-lvw`), nur hierher verlinken,
    keine Kopie ablegen.
 
+## Prüfung vor dem Commit
+
+`.githooks/pre-commit` prüft die gestagte Fassung (nicht die Arbeitskopie) auf
+Sprechernotizen, `<video src=`, Kommentare in eigenen CSS-Dateien, MP4 ohne
+Faststart und Quell- oder Werkstattdateien (`.qmd`, Skripte, `.claude/`, `tmp/`).
+Einmal je Klon aktivieren:
+
+```
+git config core.hooksPath .githooks
+```
+
+Den ganzen Bestand prüfen: `python .githooks/pre-commit --all`.
+
 Pages: Branch `main`, Ordner `/` (`.nojekyll` liegt in der Wurzel).

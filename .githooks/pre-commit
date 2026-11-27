@@ -1,0 +1,99 @@
+#!/usr/bin/env python
+"""pre-commit-Pruefung fuer talks: nur saubere, gerenderte Decks ins Repo.
+
+Prueft die GESTAGTE Fassung (Index), nicht die Arbeitskopie:
+  - eigene HTML (ausser site_libs/, index_files/): keine Sprechernotizen (class="notes"), Videos nur per data-src (kein <video src=)
+  - eigene CSS (ausser site_libs/, index_files/): keine /* Kommentare */
+  - MP4: Faststart (moov vor mdat), sonst startet das Video online erst nach komplettem Laden
+  - keine Quellen/Werkstattdateien (.qmd, .Rmd, .R, .py, .ipynb, .pptx, .claude/, tmp/, .Rproj.user)
+
+Aktivieren (einmal je Klon):  git config core.hooksPath .githooks
+Ganzen Index pruefen:         python .githooks/pre-commit --all
+"""
+import re
+import struct
+import subprocess
+import sys
+
+VENDOR = ("/site_libs/", "/index_files/")
+SOURCE_EXT = (".qmd", ".rmd", ".r", ".py", ".ipynb", ".pptx")
+SOURCE_DIRS = (".claude/", "tmp/", ".rproj.user/")
+
+
+def git(*args):
+    return subprocess.run(["git", *args], capture_output=True, check=True).stdout
+
+
+def staged_files(all_files):
+    if all_files:
+        out = git("ls-files", "-z")
+    else:
+        out = git("diff", "--cached", "--name-only", "--diff-filter=ACMR", "-z")
+    return [p for p in out.decode("utf-8").split("\0") if p]
+
+
+def blob(path):
+    return git("show", f":{path}")
+
+
+def mp4_faststart(data):
+    """True, wenn das moov-Atom vor dem mdat-Atom liegt."""
+    pos = 0
+    while pos + 8 <= len(data):
+        size, kind = struct.unpack(">I4s", data[pos:pos + 8])
+        if size == 1:
+            size = struct.unpack(">Q", data[pos + 8:pos + 16])[0]
+        elif size == 0:
+            size = len(data) - pos
+        if kind == b"moov":
+            return True
+        if kind == b"mdat":
+            return False
+        if size < 8:
+            break
+        pos += size
+    return False
+
+
+def check(path):
+    low = path.lower()
+    problems = []
+    if low.endswith(SOURCE_EXT) or any(low.startswith(d) or f"/{d}" in low for d in SOURCE_DIRS):
+        problems.append("Quelle/Werkstattdatei gehoert nicht ins Repo")
+        return problems
+    vendor = any(v in "/" + path for v in VENDOR)
+    if low.endswith(".html") and not vendor:
+        text = blob(path).decode("utf-8", errors="replace")
+        n = len(re.findall(r'class="[^"]*\bnotes\b', text))
+        if n:
+            problems.append(f'{n}x class="notes" (Sprechernotizen)')
+        n = len(re.findall(r"<video\b[^>]*\ssrc=", text))
+        if n:
+            problems.append(f"{n}x <video src= (statt data-src, laedt alle Videos sofort)")
+    elif low.endswith(".css") and not vendor:
+        n = len(re.findall(r"/\*", blob(path).decode("utf-8", errors="replace")))
+        if n:
+            problems.append(f"{n} CSS-Kommentar(e)")
+    elif low.endswith(".mp4"):
+        if not mp4_faststart(blob(path)):
+            problems.append("MP4 ohne Faststart (ffmpeg -i in.mp4 -map 0 -c copy -movflags +faststart out.mp4)")
+    return problems
+
+
+def main():
+    files = staged_files("--all" in sys.argv)
+    bad = 0
+    for path in files:
+        for p in check(path):
+            print(f"talks-Pruefung: {path}: {p}", file=sys.stderr)
+            bad += 1
+    if bad:
+        print(f"talks-Pruefung: {bad} Befund(e), Commit abgebrochen "
+              "(bewusst uebergehen: git commit --no-verify).", file=sys.stderr)
+        return 1
+    print(f"talks-Pruefung: {len(files)} Datei(en) sauber.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
