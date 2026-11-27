@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 402" font-family="Arial, Helvetica, sans-serif">
+<line x1="408.1818181818182" y1="18" x2="408.1818181818182" y2="360" stroke="#999" stroke-dasharray="4 4"/>
+<text x="20" y="46" font-size="19" fill="#222">Station 1</text>
+<line x1="459.8367885458084" y1="40" x2="501.83706890959445" y2="40" stroke="#333" stroke-width="3"/>
+<line x1="459.8367885458084" y1="32" x2="459.8367885458084" y2="48" stroke="#333" stroke-width="3"/>
+<line x1="501.83706890959445" y1="32" x2="501.83706890959445" y2="48" stroke="#333" stroke-width="3"/>
+<rect x="473.83692872770143" y="33" width="14" height="14" fill="#333"/>
+<text x="20" y="86" font-size="19" fill="#222">Station 2</text>
+<line x1="262.41668731045274" y1="80" x2="359.1458105106723" y2="80" stroke="#333" stroke-width="3"/>
+<line x1="262.41668731045274" y1="72" x2="262.41668731045274" y2="88" stroke="#333" stroke-width="3"/>
+<line x1="359.1458105106723" y1="72" x2="359.1458105106723" y2="88" stroke="#333" stroke-width="3"/>
+<rect x="303.7812489105625" y="73" width="14" height="14" fill="#333"/>
+<text x="20" y="126" font-size="19" fill="#222">Station 3</text>
+<line x1="354.14173306535105" y1="120" x2="445.6872058147489" y2="120" stroke="#333" stroke-width="3"/>
+<line x1="354.14173306535105" y1="112" x2="354.14173306535105" y2="128" stroke="#333" stroke-width="3"/>
+<line x1="445.6872058147489" y1="112" x2="445.6872058147489" y2="128" stroke="#333" stroke-width="3"/>
+<rect x="392.91446944004997" y="113" width="14" height="14" fill="#333"/>
+<text x="20" y="166" font-size="19" fill="#222">Hof 1</text>
+<rect x="477.4140059379255" y="144" width="28" height="32" fill="#fff"/>
+<text x="491.4140059379255" y="169" font-size="26" font-weight="bold" fill="#999" text-anchor="middle">?</text>
+<rect x="454.4140059379255" y="153" width="14" height="14" fill="#333"/>
+<text x="20" y="206" font-size="19" fill="#222">Hof 2</text>
+<rect x="451.2022080569664" y="184" width="28" height="32" fill="#fff"/>
+<text x="465.2022080569664" y="209" font-size="26" font-weight="bold" fill="#999" text-anchor="middle">?</text>
+<rect x="428.2022080569664" y="193" width="14" height="14" fill="#333"/>
+<text x="20" y="246" font-size="19" fill="#222">Hof 3</text>
+<rect x="682.1237800191046" y="224" width="28" height="32" fill="#fff"/>
+<text x="696.1237800191046" y="249" font-size="26" font-weight="bold" fill="#999" text-anchor="middle">?</text>
+<rect x="659.1237800191046" y="233" width="14" height="14" fill="#333"/>
+<text x="20" y="286" font-size="19" fill="#222">Hof 4</text>
+<rect x="389.09923469527905" y="264" width="28" height="32" fill="#fff"/>
+<text x="403.09923469527905" y="289" font-size="26" font-weight="bold" fill="#999" text-anchor="middle">?</text>
+<rect x="366.09923469527905" y="273" width="14" height="14" fill="#333"/>
+<line x1="20" y1="308" x2="720" y2="308" stroke="#ccc"/>
+<text x="20" y="340" font-size="19" font-weight="bold" fill="#222">gemeinsam (Stufe 2)</text>
+<rect x="394.1818181818182" y="318" width="28" height="32" fill="#fff"/>
+<text x="408.1818181818182" y="343" font-size="26" font-weight="bold" fill="#999" text-anchor="middle">?</text>
+<text x="296.8181818181818" y="394" font-size="16" fill="#555" text-anchor="middle">−1</text>
+<text x="408.1818181818182" y="394" font-size="16" fill="#555" text-anchor="middle">0</text>
+<text x="519.5454545454545" y="394" font-size="16" fill="#555" text-anchor="middle">1</text>
+<text x="630.9090909090909" y="394" font-size="16" fill="#555" text-anchor="middle">2</text>
+<text x="750" y="394" font-size="16" fill="#555" text-anchor="end">t/ha</text>
+</svg>

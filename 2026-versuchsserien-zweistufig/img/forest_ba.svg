@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Arial, Helvetica, sans-serif">
+<line x1="408.1818181818182" y1="18" x2="408.1818181818182" y2="288" stroke="#999" stroke-dasharray="4 4"/>
+<text x="20" y="46" font-size="19" fill="#222">Station 1</text>
+<line x1="459.8367885458084" y1="40" x2="501.83706890959445" y2="40" stroke="#333" stroke-width="3"/>
+<line x1="459.8367885458084" y1="32" x2="459.8367885458084" y2="48" stroke="#333" stroke-width="3"/>
+<line x1="501.83706890959445" y1="32" x2="501.83706890959445" y2="48" stroke="#333" stroke-width="3"/>
+<rect x="473.83692872770143" y="33" width="14" height="14" fill="#333"/>
+<text x="20" y="98" font-size="19" fill="#222">Station 2</text>
+<line x1="262.41668731045274" y1="92" x2="359.1458105106723" y2="92" stroke="#333" stroke-width="3"/>
+<line x1="262.41668731045274" y1="84" x2="262.41668731045274" y2="100" stroke="#333" stroke-width="3"/>
+<line x1="359.1458105106723" y1="84" x2="359.1458105106723" y2="100" stroke="#333" stroke-width="3"/>
+<rect x="303.7812489105625" y="85" width="14" height="14" fill="#333"/>
+<text x="20" y="150" font-size="19" fill="#222">Station 3</text>
+<line x1="354.14173306535105" y1="144" x2="445.6872058147489" y2="144" stroke="#333" stroke-width="3"/>
+<line x1="354.14173306535105" y1="136" x2="354.14173306535105" y2="152" stroke="#333" stroke-width="3"/>
+<line x1="445.6872058147489" y1="136" x2="445.6872058147489" y2="152" stroke="#333" stroke-width="3"/>
+<rect x="392.91446944004997" y="137" width="14" height="14" fill="#333"/>
+<text x="20" y="202" font-size="19" fill="#222">Höfe 1–4 zusammen</text>
+<line x1="424.02987197963876" y1="196" x2="543.8897423749991" y2="196" stroke="#333" stroke-width="3"/>
+<line x1="424.02987197963876" y1="188" x2="424.02987197963876" y2="204" stroke="#333" stroke-width="3"/>
+<line x1="543.8897423749991" y1="188" x2="543.8897423749991" y2="204" stroke="#333" stroke-width="3"/>
+<rect x="476.9598071773189" y="189" width="14" height="14" fill="#333"/>
+<line x1="20" y1="236" x2="720" y2="236" stroke="#ccc"/>
+<text x="20" y="268" font-size="19" font-weight="bold" fill="#222">gemeinsam (Stufe 2)</text>
+<polygon points="399.1862505623481,262 430.88609556796973,251 462.5859405735913,262 430.88609556796973,273" fill="#333"/>
+<text x="296.8181818181818" y="322" font-size="16" fill="#555" text-anchor="middle">−1</text>
+<text x="408.1818181818182" y="322" font-size="16" fill="#555" text-anchor="middle">0</text>
+<text x="519.5454545454545" y="322" font-size="16" fill="#555" text-anchor="middle">1</text>
+<text x="630.9090909090909" y="322" font-size="16" fill="#555" text-anchor="middle">2</text>
+<text x="750" y="322" font-size="16" fill="#555" text-anchor="end">t/ha</text>
+</svg>

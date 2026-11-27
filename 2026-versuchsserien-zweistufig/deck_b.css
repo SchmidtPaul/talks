@@ -1,0 +1,99 @@
+.reveal .s-a { color: #5CBE87; font-weight: bold; }
+.reveal .s-b { color: #4B9BD4; font-weight: bold; }
+.reveal .s-c { color: #c99a1c; font-weight: bold; }
+.reveal .s-d { color: #CC79A7; font-weight: bold; }
+.reveal .s-e { color: #EE8B4E; font-weight: bold; }
+
+.reveal .fallkarte { background: #f2f2f2; border-left: 8px solid var(--dunkel); padding: 0.4em 0.8em;
+  font-size: 0.8em; line-height: 1.4; margin-top: 0.6em; }
+.reveal .fallkarte p { margin: 0.15em 0; }
+.reveal .vorweg { border-left: 8px solid var(--gruen); background: var(--gruen-hell);
+  padding: 0.45em 0.9em; font-size: 0.72em; line-height: 1.4; margin-top: 0.9em; }
+.reveal .vorweg p { margin: 0; }
+
+.reveal img.feldplan { display: block; width: 76%; margin: 0 auto; }
+.reveal .lesehilfe { font-size: 0.6em; line-height: 1.5; margin-top: 0.3em; text-align: center; }
+.reveal .lesehilfe .chip { display: inline-block; width: 1.5em; text-align: center; color: #fff;
+  font-weight: bold; border-radius: 3px; margin-right: 0.25em; }
+.reveal .lesehilfe .legende { margin-top: 0.15em; }
+.reveal .lesehilfe .m { font-size: 1.15em; }
+
+.reveal .versuche { display: grid; grid-template-columns: 29% 1fr; gap: 14px; align-items: stretch; margin-top: 0.2em; }
+.reveal .versuche .fotos { display: flex; flex-direction: column; gap: 8px; }
+.reveal .versuche .fotos img { display: block; width: 100%; margin: 0; }
+.reveal .versuche .bildunterschrift { margin-top: 0.15em; text-align: center; }
+
+.reveal .versuche img.feldplan { width: 100%; height: 100%; object-fit: cover; margin: 0; background: #000;
+  max-width: none; max-height: none; }
+
+.reveal img.forest { display: block; width: 86%; margin: 0.2em auto 0 auto; }
+.reveal img.schlussbild { display: block; width: 80%; margin: 0 auto; }
+#meta2 table { font-size: 0.68em; margin-top: 0.4em; }
+#meta2 .kern { font-size: 0.6em; margin-top: 1em; }
+
+.reveal .klammer { font-size: 0.66em; line-height: 1.4; color: #333; margin-top: 1em;
+  border-top: 2px solid #ccc; padding-top: 0.5em; }
+.reveal .klammer p { margin: 0; }
+.reveal .takehome.mitnehmen { font-size: 0.85em; }
+
+.reveal .mm { font-size: 0.53em; line-height: 1.25; margin-top: 0.2em; }
+.reveal .mm-wurzel { position: relative; z-index: 1; width: fit-content; margin: 0 auto; padding: 0.35em 1.1em; border-radius: 1.2em;
+  background: var(--dunkel, #333); color: #fff; font-weight: bold; font-size: 1.25em; }
+.reveal .mm-stamm { position: relative; height: 1.4em; margin: 0 25%; border: 3px solid #999;
+  border-bottom: none; border-radius: 0.6em 0.6em 0 0; }
+.reveal .mm-stamm::before { content: ""; position: absolute; left: 50%; top: -0.8em; height: 0.8em;
+  border-left: 3px solid #999; }
+.reveal .mm-aeste { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6em; }
+.reveal .mm-knoten { width: fit-content; margin: 0 auto 0.4em auto; padding: 0.3em 1em; border-radius: 0.8em;
+  font-weight: bold; font-size: 1.12em; text-align: center; border: 3px solid var(--gruen, #00923f);
+  background: var(--gruen-hell, #e6f4ec); }
+.reveal .mm-ast:last-child .mm-knoten { border-color: #4B9BD4; background: #e7f1fa; }
+.reveal .mm-knoten span { display: block; font-weight: normal; font-size: 0.78em; color: #555; }
+.reveal ul.mm-blaetter { list-style: none; margin: 0 0 0 1.2em; padding: 0 0 0 1em;
+  border-left: 3px solid #bbb; }
+.reveal ul.mm-blaetter li { position: relative; margin: 0 0 0.55em 0; padding: 0; }
+.reveal ul.mm-blaetter li::before { content: ""; position: absolute; left: -1em; top: 0.65em; width: 0.8em;
+  border-top: 3px solid #bbb; }
+.reveal ul.mm-blaetter li span { display: block; color: #666; font-size: 0.85em; font-style: italic; }
+
+.reveal .pubs { font-size: 0.6em; line-height: 1.2; }
+.reveal .pubs .mm-wurzel { font-size: 1.1em; padding: 0.25em 1em; }
+.reveal .pubs-stamm { height: 1em; margin: 0 33% 0 16.5%; }
+.reveal .pubs-stamm::before { left: 66.9%; }
+.reveal .pubs-ast:last-child .mm-knoten { border-color: #3d84bf; background: #e7f1fa; }
+.reveal .pubs-raster { display: grid; grid-template-columns: 1fr 2fr; gap: 1.2em; }
+.reveal .pubs-ast .mm-knoten { margin-bottom: 0.45em; font-size: 1em; padding: 0.2em 0.9em; }
+.reveal .pubs-zwei { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, auto);
+  grid-auto-flow: column; gap: 0.5em 0.8em; }
+.reveal .pub .au .jahr { font-weight: bold; color: #1f1f1f; white-space: nowrap; }
+.reveal .pubs-ast > .pub + .pub { margin-top: 0.5em; }
+.reveal .pub { background: #fff; border: 1px solid #d6d6d6; box-shadow: 0 2px 5px rgba(0,0,0,0.12);
+  padding: 0 0 0.35em 0; text-align: left; }
+.reveal .pub .kopf { display: flex; justify-content: space-between; gap: 0.6em; padding: 0.15em 0.55em;
+  font-size: 0.6em; color: #fff; text-transform: uppercase; letter-spacing: 0.02em; }
+.reveal .pub .kopf span { white-space: nowrap; }
+.reveal .pub.sw .kopf { background: var(--gruen); }
+.reveal .pub.ma .kopf { background: #3d84bf; }
+.reveal .pub .ti { font-family: Georgia, "Times New Roman", serif; font-weight: bold; font-size: 0.92em;
+  margin: 0.3em 0.55em 0.15em 0.55em; color: #1f1f1f; }
+.reveal .pub .au { font-size: 0.68em; color: #555; margin: 0 0.55em; }
+
+.reveal .schluss.lang { font-size: 0.46em; margin-top: 0.4em; }
+.reveal .schluss.lang .links p { margin: 0.25em 0; }
+.reveal .schluss.lang .links p.ref { padding-left: 1.2em; text-indent: -1.2em; }
+.reveal .schluss.lang img.qr { width: 150px; height: 150px; }
+
+.reveal .takehome.gd-satz { font-size: 0.72em; font-weight: normal; line-height: 1.4; }
+
+.reveal .takehome.mitnehmen { font-weight: normal; }
+.reveal .takehome.mitnehmen ul { margin: 0; padding-left: 1.1em; }
+.reveal .takehome.mitnehmen li { margin: 0.45em 0; }
+
+.reveal .code2 { font-size: 1em; margin-top: 0.3em; }
+.reveal .code2 .code-kopf { display: block; font-weight: bold; font-size: 0.72em; margin-bottom: 0.2em; }
+.reveal .code2 pre { width: 100%; margin: 0; box-shadow: none; }
+.reveal .code2 pre code { font-size: 0.82em; line-height: 1.35; max-height: none; }
+.reveal .nowrap { white-space: nowrap; }
+
+.reveal .fork-hinweis { display: block; width: 48%; margin-top: 1.4em; font-size: 0.42em; color: #8a8a8a; }
+.reveal .fork-hinweis a { color: #8a8a8a; text-decoration: underline; }

@@ -1,0 +1,128 @@
+:root {
+  --sas-step:      #000080;
+  --sas-keyword:   #0000ff;
+  --sas-comment:   #008000;
+  --sas-string:    #7f00ff;
+  --sas-number:    #008000;
+  --sas-macro:     #7f0055;
+  --sas-macrovar:  #7f0055;
+  --sas-const:     #000080;
+  --sas-func:      #000000;
+  --sas-datalines: #666666;
+  --sas-text:      #000000;
+  --sas-bg:        #ffffff;
+  --sas-border:    #d7d7d7;
+  --sas-gutter:    #808080;
+}
+
+div.sourceCode:has(> pre.sas),
+div.sourceCode:has(code.sas) {
+  background-color: var(--sas-bg);
+  border: 1px solid var(--sas-border);
+  border-radius: 3px;
+}
+pre.sourceCode.sas,
+pre.sourceCode.sas > code.sourceCode {
+  background-color: var(--sas-bg);
+}
+
+pre.sourceCode.sas code.sourceCode span,
+code.sourceCode.sas span { color: var(--sas-text); }
+
+pre.sourceCode.sas code.sourceCode span.cf,
+code.sourceCode.sas span.cf { color: var(--sas-step); font-weight: 700; }
+
+pre.sourceCode.sas code.sourceCode span.kw,
+code.sourceCode.sas span.kw { color: var(--sas-keyword); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.co,
+code.sourceCode.sas span.co { color: var(--sas-comment); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.do,
+code.sourceCode.sas span.do { color: var(--sas-comment); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.cv,
+code.sourceCode.sas span.cv { color: var(--sas-comment); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.st,
+code.sourceCode.sas span.st { color: var(--sas-string); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.ss,
+code.sourceCode.sas span.ss { color: var(--sas-string); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.ch,
+code.sourceCode.sas span.ch { color: var(--sas-string); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.dv,
+code.sourceCode.sas span.dv { color: var(--sas-number); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.fl,
+code.sourceCode.sas span.fl { color: var(--sas-number); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.bn,
+code.sourceCode.sas span.bn { color: var(--sas-number); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.pp,
+code.sourceCode.sas span.pp { color: var(--sas-macro); font-weight: 700; }
+
+pre.sourceCode.sas code.sourceCode span.im,
+code.sourceCode.sas span.im { color: var(--sas-macro); font-weight: 700; }
+
+pre.sourceCode.sas code.sourceCode span.va,
+code.sourceCode.sas span.va { color: var(--sas-macrovar); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.cn,
+code.sourceCode.sas span.cn { color: var(--sas-const); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.fu,
+code.sourceCode.sas span.fu { color: var(--sas-func); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.vs,
+code.sourceCode.sas span.vs { color: var(--sas-datalines); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.op,
+code.sourceCode.sas span.op { color: var(--sas-text); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.ot,
+code.sourceCode.sas span.ot { color: var(--sas-text); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.at,
+code.sourceCode.sas span.at { color: var(--sas-text); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.dt,
+code.sourceCode.sas span.dt { color: var(--sas-text); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.bu,
+code.sourceCode.sas span.bu { color: var(--sas-text); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.er,
+code.sourceCode.sas span.er { color: var(--sas-text); font-weight: 400; }
+
+pre.sourceCode.sas code.sourceCode span.al,
+code.sourceCode.sas span.al { color: var(--sas-text); font-weight: 400; }
+
+pre.sas.numberLines > code > span > a:first-child::before,
+pre.numberLines.sas > code > span > a:first-child::before {
+  color: var(--sas-gutter);
+  border-right: 1px solid var(--sas-border);
+  padding-right: .6em;
+  margin-right: .4em;
+  text-align: right;
+}
+
+body.quarto-dark {
+  --sas-step:      #7fb2ff;
+  --sas-keyword:   #6a9bff;
+  --sas-comment:   #6ac46a;
+  --sas-string:    #c792ea;
+  --sas-number:    #6ac46a;
+  --sas-macro:     #ff8fd0;
+  --sas-macrovar:  #ff8fd0;
+  --sas-const:     #7fb2ff;
+  --sas-func:      #e0e0e0;
+  --sas-datalines: #9a9a9a;
+  --sas-text:      #e0e0e0;
+  --sas-bg:        #1e1e1e;
+  --sas-border:    #3a3a3a;
+  --sas-gutter:    #8a8a8a;
+}
