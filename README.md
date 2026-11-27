@@ -12,7 +12,6 @@ Ein Ordner je Vortrag, `JJJJ-kurzname/`:
 - `index.html` - Online-Fassung (Quarto-reveal.js-Präsentation, mit `img/`,
   `media/`, `index_files/` und CSS daneben), erreichbar als
   `schmidtpaul.github.io/talks/JJJJ-kurzname/`
-- `schmidt-JJJJ-kurzname.pdf` - Folien als PDF (falls vorhanden)
 
 | Ordner | Vortrag | Anlass |
 |---|---|---|
@@ -20,7 +19,7 @@ Ein Ordner je Vortrag, `JJJJ-kurzname/`:
 | `2026-wiederholung-randomisation/` | Wiederholung und Randomisation – warum beide zusammengehören | OFE-Workshop 2026, HfWU Nürtingen |
 | `2025-wiederholungen-feldversuche/` | Wiederholungen in landwirtschaftlichen Feldversuchen – Bedeutung und Definition | OFE-Workshop 2025, LWK Niedersachsen |
 
-Hier liegen nur gerenderte Folien und PDFs, keine Quellen (`.qmd`, Skripte, Notizen).
+Hier liegen nur gerenderte Folien (bewusst keine PDFs), keine Quellen (`.qmd`, Skripte, Notizen).
 Die Quellen bleiben in den privaten Arbeitsordnern bzw. -repos. Der Vortrag von 2025
 lag früher im eigenen Repo `vortrag_wdh`; die alte Adresse
 <https://schmidtpaul.github.io/vortrag_wdh/> leitet hierher weiter.
@@ -28,7 +27,7 @@ lag früher im eigenen Repo `vortrag_wdh`; die alte Adresse
 ## Neuen Vortrag ergänzen
 
 1. Ordner `JJJJ-kurzname/` anlegen, gerenderte Präsentation hineinkopieren,
-   Haupt-HTML in `index.html` umbenennen; PDF als `schmidt-JJJJ-kurzname.pdf`.
+   Haupt-HTML in `index.html` umbenennen.
    Sprechernotizen (`<aside class="notes">`) und alle Kommentare in den
    eigenen CSS-Dateien (`/* … */`) entfernen.
    Videos fürs Netz vorbereiten:
